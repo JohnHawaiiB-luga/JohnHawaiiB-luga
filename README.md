@@ -12,11 +12,12 @@
            ((                   Study: ............. BSc (Hons) Computer Science, CCCU · 2026–27
             \\
              \\                 Focus.Graphics: .... Vulkan, SPIR-V, Direct3D 12 / 9, Ramses
-         _____))_____           Focus.Reversing: ... native rehosting, engine diagnostics
+         _____))_____           Focus.Reversing: ... decompilation proven by behavior, engine diagnostics
       ~~~~~~        ~~~~~~      Focus.Tooling: ..... validation, runtime diagnostics, test automation
                                 Languages: ......... C++17/20, Python, C#, CMake
                                 Tools: ............. Ghidra, RenderDoc, Qt, Git
                                 Motto: ............. "looks right" is not a test result
+                                Latest: ............ erikgaren.com/writeups/christmas-2026.html
 
                                 🟥🟧🟨🟩🟦🟪⬛⬜
 ```
